@@ -1,12 +1,12 @@
 const http = require('node:http');
 const { route } = require('./router');
-const { sendJson, sendError } = require('./http-utils');
+const { sendError } = require('./http-utils');
 
 const port = process.env.PORT ? Number(process.env.PORT) : 3000;
 
 const info = {
-    fullName: 'YOUR FULL NAME',
-    group: 'YOUR GROUP',
+    fullName: 'Nurlybek Anuar',
+    group: 'SE-2534',
     variant: 4,
     resource: 'products',
     endpoints: [

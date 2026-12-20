@@ -1,8 +1,8 @@
 # Assignment 1 — Products API
 
-- Full name: YOUR FULL NAME
-- Group: YOUR GROUP
-- Last digit of Student ID: 4
+- Full name: Nurlybek Anuar
+- Group: Se-2534
+- 254444
 - Variant: 4 (Products)
 - Resource: `/api/products`
 
