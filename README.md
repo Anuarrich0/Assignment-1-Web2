@@ -1,7 +1,7 @@
 # Assignment 1 — Products API
 
 - Full name: Nurlybek Anuar
-- Group: Se-2534
+- Group: SE-2534
 - 254444
 - Variant: 4 (Products)
 - Resource: `/api/products`
