@@ -42,7 +42,3 @@ POST returns a product ID in `data.id` and its URL in the `Location` header. Cat
 ## Postman
 
 Import `postman/assignment1.postman_collection.json` and run the requests in order. The create request stores the test product ID for the item requests. The delete request removes that test product. The collection includes four error cases.
-
-## AI usage
-
-I used ChatGPT to learn how the Node.js HTTP server works, draft the API implementation and README, and prepare and check the Postman requests and sample data.
