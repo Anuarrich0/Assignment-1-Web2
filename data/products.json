@@ -1,8 +1,47 @@
 [
-    {
-        "name": "Keyboard",
-        "category": "electronics",
-        "price": 13500,
-        "inStock": true
-    }
+  {
+    "name": "Keyboard",
+    "category": "electronics",
+    "price": 13500,
+    "inStock": true,
+    "id": "55d9587f-a6fe-4513-ad73-ade675347188",
+    "createdAt": "2026-12-20T18:02:14.328Z",
+    "updatedAt": "2026-12-20T18:02:14.328Z"
+  },
+  {
+    "name": "Wireless Mouse",
+    "category": "electronics",
+    "price": 8500,
+    "inStock": true,
+    "id": "58eeb2bc-94a4-42ea-843b-3fe5f670a6c7",
+    "createdAt": "2026-12-20T18:02:14.328Z",
+    "updatedAt": "2026-12-20T18:02:14.328Z"
+  },
+  {
+    "name": "Desk Lamp",
+    "category": "home",
+    "price": 11200,
+    "inStock": true,
+    "id": "c6b8c849-f95c-4818-b1e2-b2de50da5891",
+    "createdAt": "2026-12-20T18:02:14.328Z",
+    "updatedAt": "2026-12-20T18:02:14.328Z"
+  },
+  {
+    "name": "Notebook",
+    "category": "stationery",
+    "price": 1500,
+    "inStock": false,
+    "id": "006146f4-23fa-4ac3-9b58-1b2ea8637abc",
+    "createdAt": "2026-12-20T18:02:14.328Z",
+    "updatedAt": "2026-12-20T18:02:14.328Z"
+  },
+  {
+    "name": "Water Bottle",
+    "category": "sports",
+    "price": 4200,
+    "inStock": true,
+    "id": "a82276b5-a0d3-45f8-8f95-bc591efca439",
+    "createdAt": "2026-12-20T18:02:14.328Z",
+    "updatedAt": "2026-12-20T18:02:14.328Z"
+  }
 ]

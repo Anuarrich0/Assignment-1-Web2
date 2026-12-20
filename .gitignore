@@ -1,3 +1,5 @@
 node_modules/
 .env
 data/*.tmp
+/product.json
+/patch.json
